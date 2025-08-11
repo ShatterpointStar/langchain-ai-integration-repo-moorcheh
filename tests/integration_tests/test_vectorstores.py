@@ -6,7 +6,7 @@ from langchain_core.vectorstores import VectorStore
 from langchain_tests.integration_tests.vectorstores import VectorStoreIntegrationTests
 from langchain_moorcheh import MoorchehVectorStore
 
-MOORCHEH_API_KEY = "dAUNwJB8Ki26eL6ufctkyaIpPqaEVCak8I43uTMn"
+MOORCHEH_API_KEY = "test-api-key"
 NAMESPACE_NAME = "test-integration-ns"
 NAMESPACE_TYPE = "text"
 
