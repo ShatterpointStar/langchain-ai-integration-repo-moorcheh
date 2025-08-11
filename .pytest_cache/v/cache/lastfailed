@@ -1,0 +1,6 @@
+{
+  "tests/integration_tests/test_vectorstores.py::TestMoorchehVectorStore::test_get_by_ids_missing_async": true,
+  "tests/integration_tests/test_vectorstores.py::TestMoorchehVectorStore::test_add_documents_documents_async": true,
+  "tests/integration_tests/test_vectorstores.py::TestMoorchehVectorStore::test_add_documents_with_existing_ids_async": true,
+  "tests/integration_tests/test_vectorstores.py::TestMoorchehVectorStore::test_get_by_ids_async": true
+}
